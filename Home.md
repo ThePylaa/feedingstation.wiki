@@ -6,7 +6,7 @@
 ## Arduino
 * implement softwareinterrupt if wifi breaks
 * implement two routines: with/out wifi
-* add rfid check
   * implement check if portion is already eaten or not
+* add rfid check 
 * delete printschedule function
 
