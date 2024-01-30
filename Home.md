@@ -7,5 +7,5 @@
 * implement softwareinterrupt if wifi breaks
 * implement two routines: with/out wifi
 * add rfid check
-
+* delete printschedule function
 
